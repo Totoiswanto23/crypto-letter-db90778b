@@ -21,7 +21,10 @@ Here's the one lesson worth keeping: only ever risk money you can afford to lose
 
 You didn't lose your judgment; you paid tuition for it. Step away from the charts tonight, get some sleep, and come back slower. I'm here, and one day we'll laugh about this.`;
 
-// The gate: UTF-8 text, 1 to 700 characters, not only whitespace.
+// The gate: the bounty counts characters, so the letter must be 1–700
+// characters, hold real words (not only whitespace), and carry no
+// leading or trailing whitespace — the write below adds no newline,
+// so the file is exactly the letter, nothing more.
 if (LETTER.length < 1 || LETTER.length > MAX_CHARS) {
   console.error(`entry must be 1-${MAX_CHARS} characters, got ${LETTER.length}`);
   process.exit(1);
